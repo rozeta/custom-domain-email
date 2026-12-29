@@ -30,3 +30,15 @@ for(const [locale,path] of [['ko',''],['en','en/']]){
    assert.doesNotMatch(plan,/\b(fetch|localStorage|sessionStorage|XMLHttpRequest|WebSocket|sendBeacon)\b/)
  })
 }
+
+test('only the two canonical language pages are submitted and the ownership marker is present',()=>{
+ const urls = [...map.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1])
+ assert.deepEqual(urls.sort(),[site,site+'en/'])
+ assert.match(read('index.html'), /<meta name="google-site-verification" content="[A-Za-z0-9_-]+"/)
+ for(const path of ['','en/']){
+   const html=read(path+'index.html')
+   for(const [,language,href] of html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)){
+     assert.equal(href, language==='en'?site+'en/':site)
+   }
+ }
+})
