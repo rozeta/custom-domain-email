@@ -1,0 +1,15 @@
+# Custom domain email guide by the developer of Srebi
+
+> If you already own a domain, forwarding to Gmail can avoid a mailbox subscription. Sending from the domain needs an authorized outbound path. Domain renewals and usage limits still apply.
+
+- [개인 도메인으로 무료 이메일 만드는 법과 설정 선택 도구](https://rozeta.github.io/custom-domain-email/)
+- [How to set up free custom domain email](https://rozeta.github.io/custom-domain-email/en/)
+- [Receive at Gmail with Cloudflare Email Routing](https://rozeta.github.io/custom-domain-email/en/#forward)
+- [Send replies from a custom address in Gmail](https://rozeta.github.io/custom-domain-email/en/#send)
+- [Use a local inbox with Srebi and optional direct SMTP](https://rozeta.github.io/custom-domain-email/en/#local)
+- [Delivery evidence and limitations](https://github.com/rozeta/srebi/blob/main/COMPATIBILITY.md)
+- [Official installation guide](https://github.com/rozeta/srebi/blob/main/INSTALL.md)
+- [Cloudflare routing and sending prices](https://developers.cloudflare.com/email-service/platform/pricing/)
+- [Gmail Send mail as instructions](https://support.google.com/mail/answer/22370)
+
+For simple receive-only use, forwarding does not require Srebi. Srebi is an open-source developer preview for people who prefer a local inbox and encrypted backups. Direct SMTP depends on ISP permission, port 25, address verification and recipient policy. Preserve any existing mail setup. The tool is local and never changes DNS.
